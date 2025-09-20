@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureAi (FAI) - Future of Memes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Future of Memes</h1>
+        <p>Follow us on X: <a href="https://x.com/futureaiFuture" target="_blank">@futureaiFuture</a></p>
+        <p>Buy $FAI on Raydium (Solana DEX) – Connect your wallet like Phantom!</p>
+        <a href="https://raydium.io/swap/?inputMint=sol&outputMint=GkQGVEa7LqkqkfWixRV78VNh7529vdQvDPN1BpSgbonk" target="_blank">
+            <button>Buy Future on Raydium</button>
+        </a>
+        <p>FutureAi (FAI) - The Future of Memes</p>
+        <div class="login-section">
+            <button onclick="loginWithX()">Login with X</button>
+            <button onclick="loginAsGuest()">Login as Guest</button>
+            <p id="userStatus">Not logged in</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Background with blue sperm and robot pattern */
+    background-color: #1a1a1a;
+    background-image: 
+        radial-gradient(circle at 20% 20%, rgba(0, 0, 255, 0.1) 10%, transparent 10.1%),
+        radial-gradient(circle at 80% 80%, rgba(0, 0, 255, 0.1) 10%, transparent 10.1%),
+        /* Sperm-like shapes (elongated ovals) */
+        linear-gradient(45deg, rgba(0, 0, 255, 0.2) 0%, rgba(0, 0, 255, 0.2) 30%, transparent 30.1%),
+        linear-gradient(-45deg, rgba(0, 0, 255, 0.2) 0%, rgba(0, 0, 255, 0.2) 30%, transparent 30.1%),
+        /* Robot-like shapes (blocky forms) */
+        radial-gradient(circle at 40% 60%, rgba(100, 100, 100, 0.2) 5%, transparent 5.1%),
+        radial-gradient(circle at 60% 40%, rgba(100, 100, 100, 0.2) 5%, transparent 5.1%);
+    background-size: 200px 200px;
+    background-position: 0 0, 0 0, 0 0, 0 0, 50px 50px, 150px 150px;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    background: #2d2d2d;
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 400px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+p {
+    font-size: 1em;
+    margin: 10px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #00aaff;
+}
+
+button {
+    background-color: #00aaff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 3px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #0088cc;
+}
+
+.login-section {
+    margin-top: 15px;
+}
+
+#userStatus {
+    font-size: 0.9em;
+    margin-top: 10px;
+    color: #cccccc;
+}
+
+@media (max-width: 480px) {
+    .container { padding: 15px; max-width: 300px; }
+    h1 { font-size: 1.5em; }
+    button { font-size: 0.9em; padding: 8px 15px; }
+}
